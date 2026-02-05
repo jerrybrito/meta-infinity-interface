@@ -1,0 +1,2 @@
+# Requires: abandoned-emptiness
+# (Not available on PyPI)
